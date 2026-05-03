@@ -18,9 +18,9 @@ module alarm ();
         minutes = 0;
         hours = 0;
 
-        Target_sec   = 30;
-        Target_min   = 15;
-        Target_hours = 10;
+        Target_sec   = 0;
+        Target_min   = 5;
+        Target_hours = 0;
 
         alarm_buzzing = 0;
         reset_btn = 0;
